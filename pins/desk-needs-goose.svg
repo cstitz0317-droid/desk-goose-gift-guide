@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+<rect width="1000" height="1500" fill="#e8f1fb"/>
+<text x="500" y="170" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-weight="700" font-size="76" fill="#14365a">Your Desk Needs</text>
+<text x="500" y="262" text-anchor="middle" font-family="Georgia, 'DejaVu Serif', serif" font-weight="700" font-size="70" fill="#c2185b">a Goose. Here’s Why.</text>
+<circle cx="500" cy="780" r="380" fill="#c2185b" opacity="0.14"/>
+<g transform="translate(140 420) scale(2.4)">
+  <ellipse cx="150" cy="300" rx="120" ry="16" fill="#000" opacity="0.08"/>
+  <path d="M60 230 C40 300 250 320 262 238 C270 190 225 176 190 196 L160 205 C150 175 150 120 140 90 C128 60 96 64 98 98 C100 140 120 170 120 205 C90 200 70 210 60 230Z" fill="#fff" stroke="#d9d4cc" stroke-width="3"/>
+  <path d="M262 238 l26 -22 l-8 30z" fill="#fff" stroke="#d9d4cc" stroke-width="3"/>
+  <path d="M98 92 L62 100 L98 112Z" fill="#f59e0b"/>
+  <circle cx="114" cy="86" r="6" fill="#222"/>
+  
+</g>
+<text x="500" y="1280" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="40" fill="#14365a">The internet’s favorite desk buddy</text>
+<rect x="250" y="1330" width="500" height="96" rx="48" fill="#c2185b"/>
+<text x="500" y="1392" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-weight="700" font-size="38" fill="#e8f1fb">See the picks →</text>
+</svg>
