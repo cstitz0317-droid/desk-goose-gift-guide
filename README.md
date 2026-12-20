@@ -20,7 +20,10 @@ Pinterest pins (docs/pins/*.png)  →  Gift guide page (docs/index.html)  →  A
 2. **Join Amazon Associates** at affiliate-program.amazon.com. List the site address and your Pinterest profile. Amazon reviews the account after your first **3 qualifying sales within 180 days**. If that doesn't happen, the account closes and you can reapply.
 3. **Fill in `config.json`** with your tracking tag (like `yourname-20`) and the site address, then run `node build.js` and `node schedule.js` and republish.
 4. **Pinterest:** create a free business account and three boards: *Desk Goose Outfits*, *Funny Coworker Gifts*, *Desk Goose Ideas*. Add the site in Pinterest settings as a claimed website.
-5. **Upload the pins:** in Pinterest, Create → Create Pin → Bulk create Pins → upload `pinterest-bulk-upload.csv`. Pinterest limits how far ahead pins can be scheduled; if it rejects later dates, upload in two halves (`node schedule.js 2027-01-05 14`, then later `node schedule.js 2027-01-19 16`).
+5. **Post the pins.** Bulk upload isn't offered on this Pinterest account, so pins go out through one-click links: `https://www.pinterest.com/pin/create/button/?url=PAGE&media=IMAGE&description=TEXT` (all three URL-encoded). The link opens Pinterest with the image, website link and description filled in; pick the board, add the title and save or schedule. Don't use "Save from URL" with the image address: Pinterest then locks the pin's link to the .png instead of the website. (`pinterest-bulk-upload.csv` is kept only in case bulk upload becomes available.)
+
+## Pin log
+- 20 Dec 2026: 6 pins (one per image in docs/pins/) posted/scheduled one day apart, 20–25 Dec. Each links to the matching gift-guide section.
 
 ## Rules you must follow
 - **Disclosure:** the page carries Amazon's required statement ("As an Amazon Associate I earn from qualifying purchases"), and every pin description ends with `#affiliate`. Keep both.
